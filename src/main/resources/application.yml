@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    # MySQL Database Configuration
+    url: jdbc:mysql://localhost:3306/lab_db?sslMode=REQUIRED&serverTimezone=Asia/Kolkata
+    username: root
+    password: "Tiger123@"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    # Hibernate & JPA
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8080

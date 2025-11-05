@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "patients": "रुग्ण",
+    "newPatient": "नवीन रुग्ण",
+    "orderTest": "चाचणी ऑर्डर",
+    "tests": "चाचण्या"
+  },
+  "dashboard": {
+    "title": "रुग्ण यादी",
+    "subtitle": "शोधा, पहा आणि व्यवस्थापित करा",
+    "newPatient": "नवीन रुग्ण",
+    "orderTest": "चाचणी ऑर्डर"
+  },
+  "form": {
+    "firstName": "पहिले नाव",
+    "lastName": "आडनाव",
+    "gender": "लिंग",
+    "dob": "जन्मतारीख",
+    "phone": "फोन",
+    "email": "ईमेल",
+    "save": "जतन करा",
+    "clear": "क्लिअर",
+    "back": "मागे"
+  },
+  "patient": {
+    "createTitle": "रुग्ण नोंदणी",
+    "code": "कोड",
+    "history": "चाचणी इतिहास",
+    "recent": "अलीकडील ऑर्डर्स",
+    "newOrder": "नवीन ऑर्डर"
+  },
+  "order": {
+    "title": "डायग्नोस्टिक चाचणी ऑर्डर",
+    "patient": "रुग्ण",
+    "sampleType": "नमुना प्रकार",
+    "selectTests": "चाचणी निवडा",
+    "typeToSearch": "चाचणीचे नाव टाइप करा (उदा. CBC, FBS)",
+    "selectedTests": "निवडलेल्या चाचण्या",
+    "tatPrice": "TAT व किंमत",
+    "createOrder": "ऑर्डर तयार करा",
+    "addOne": "किमान एक चाचणी जोडा"
+  },
+  "tests": {
+    "createEdit": "चाचणी तयार / संपादित",
+    "code": "कोड",
+    "name": "नाव",
+    "type": "प्रकार (नावाने)",
+    "tat": "TAT (तास)",
+    "price": "किंमत (₹)",
+    "parameters": "पॅरामीटर्स",
+    "addParam": "पॅरामीटर जोडा",
+    "existing": "विद्यमान चाचण्या"
+  },
+  "report": {
+    "back": "मागे",
+    "sendWhatsApp": "व्हॉट्सअ‍ॅपवर पाठवा",
+    "print": "प्रिंट",
+    "approved": "मंजूर वेळ:",
+    "status": "स्थिती",
+    "reportNo": "रिपोर्ट क्रमांक",
+    "patient": "रुग्ण",
+    "reference": "रेफरन्स",
+    "result": "निकाल",
+    "units": "युनिट्स",
+    "parameter": "पॅरामीटर",
+    "letterhead": "लेटरहेड",
+    "margins": "मार्जिन",
+    "top": "वरचे",
+    "left": "डावे",
+    "showLetterhead": "लेटरहेड दाखवा"
+  },
+  "common": {
+    "total": "एकूण",
+    "searchPH": "नाव, कोड किंवा फोन ने शोधा"
+  }
+}

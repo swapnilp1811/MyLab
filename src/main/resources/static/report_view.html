@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhanwantari Clinic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/config.js"></script>
+<script defer src="assets/js/i18n.js"></script>
+<script defer src="assets/js/api.js"></script>
+<script defer src="assets/js/ui.js"></script>
+
+<script defer src="assets/js/pages/report_view.js"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+  <div class="container-xxl">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="assets/img/logo-dhanwantari.svg" width="30" height="30" alt="">
+      <span class="fw-bold">Dhanwantari Clinic</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav.patients"><i class="bi bi-people"></i> Patients</a></li>
+        <li class="nav-item"><a class="nav-link" href="patients_new.html" data-i18n="nav.newPatient"><i class="bi bi-person-plus"></i> New Patient</a></li>
+        <li class="nav-item"><a class="nav-link" href="order_create.html" data-i18n="nav.orderTest"><i class="bi bi-bag-plus"></i> Order Test</a></li>
+        <li class="nav-item"><a class="nav-link" href="tests_catalog.html" data-i18n="nav.tests"><i class="bi bi-collection"></i> Tests</a></li>
+        <li class="nav-item dropdown ms-2">
+          <a class="nav-link dropdown-toggle" href="#" id="langDD" role="button" data-bs-toggle="dropdown"><i class="bi bi-translate"></i> <span id="langLabel">EN</span></a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item lang-switch" data-lang="en">English</a></li>
+            <li><a class="dropdown-item lang-switch" data-lang="mr">मराठी</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container-xxl my-4">
+  <div class="row justify-content-center">
+    <div class="col-xl-10">
+      <div class="d-flex justify-content-between align-items-center mb-3 no-print">
+        <div>
+          <a class="btn btn-sm btn-outline-secondary" href="index.html"><i class="bi bi-arrow-left"></i> <span data-i18n="report.back">Back</span></a>
+        </div>
+        <div class="d-flex gap-2 align-items-center">
+          <div class="d-flex align-items-center gap-2">
+            <span class="small" data-i18n="report.letterhead">Letterhead</span>
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" id="toggleLetterhead">
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-2">
+            <span class="small" data-i18n="report.margins">Margins</span>
+            <label class="small" data-i18n="report.top">Top</label><input type="range" min="0" max="80" value="32" id="padTop" class="form-range" style="width:120px">
+            <label class="small" data-i18n="report.left">Left</label><input type="range" min="0" max="80" value="32" id="padLeft" class="form-range" style="width:120px">
+          </div>
+          <button class="btn btn-outline-primary" id="whatsBtn"><i class="bi bi-whatsapp"></i> <span data-i18n="report.sendWhatsApp">Send on WhatsApp</span></button>
+          <button class="btn btn-primary" onclick="window.print()"><i class="bi bi-printer"></i> <span data-i18n="report.print">Print</span></button>
+        </div>
+      </div>
+      <div class="position-relative report-paper" id="paper">
+        <div class="report-letterhead" id="letterhead" style="background-image:url('assets/img/letterhead_a4.png');"></div>
+        <div class="report-header d-flex align-items-start justify-content-between">
+          <div>
+            <div class="h4 mb-0">Dhanwantari Diagnostic Laboratory</div>
+            <div class="text-secondary">Akluj, Maharashtra • +91-98XXXXXXX</div>
+          </div>
+          <div class="qr-box small text-secondary">QR</div>
+        </div>
+        <div class="row small">
+          <div class="col-md-8">
+            <div><strong data-i18n="report.patient">Patient</strong>: <span id="rpName"></span></div>
+            <div><strong data-i18n="patient.code">Code</strong>: <span id="rpCode"></span></div>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <div><strong data-i18n="report.reportNo">Report #</strong> <span id="rpNo"></span></div>
+            <div><strong data-i18n="report.status">Status</strong>: <span id="rpStatus" class="badge bg-light text-dark"></span></div>
+          </div>
+        </div>
+        <hr>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <thead class="table-light">
+              <tr>
+                <th data-i18n="report.parameter">Parameter</th>
+                <th class="text-end" data-i18n="report.result">Result</th>
+                <th data-i18n="report.units">Units</th>
+                <th data-i18n="report.reference">Reference</th>
+              </tr>
+            </thead>
+            <tbody id="rpRows"></tbody>
+          </table>
+        </div>
+        <div class="text-secondary small"><span data-i18n="report.approved">Approved at:</span> <span id="rpApproved"></span></div>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

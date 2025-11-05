@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "patients": "Patients",
+    "newPatient": "New Patient",
+    "orderTest": "Order Test",
+    "tests": "Tests"
+  },
+  "dashboard": {
+    "title": "Patients Dashboard",
+    "subtitle": "Search, view, and manage patients",
+    "newPatient": "New Patient",
+    "orderTest": "Order Test"
+  },
+  "form": {
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "gender": "Gender",
+    "dob": "Date of Birth",
+    "phone": "Phone",
+    "email": "Email",
+    "save": "Save",
+    "clear": "Clear",
+    "back": "Back"
+  },
+  "patient": {
+    "createTitle": "Create Patient",
+    "code": "Code",
+    "history": "Test History",
+    "recent": "Recent orders",
+    "newOrder": "New Order"
+  },
+  "order": {
+    "title": "Order Diagnostic Test",
+    "patient": "Patient",
+    "sampleType": "Sample Type",
+    "selectTests": "Select Tests",
+    "typeToSearch": "Type test name (e.g., CBC, FBS)",
+    "selectedTests": "Selected Tests",
+    "tatPrice": "TAT & price snapshot",
+    "createOrder": "Create Order",
+    "addOne": "Add at least one test"
+  },
+  "tests": {
+    "createEdit": "Create / Edit Test",
+    "code": "Code",
+    "name": "Name",
+    "type": "Type (by name)",
+    "tat": "TAT (hrs)",
+    "price": "Price (₹)",
+    "parameters": "Parameters",
+    "addParam": "Add Parameter",
+    "existing": "Existing Tests"
+  },
+  "report": {
+    "back": "Back",
+    "sendWhatsApp": "Send on WhatsApp",
+    "print": "Print",
+    "approved": "Approved at:",
+    "status": "Status",
+    "reportNo": "Report #",
+    "patient": "Patient",
+    "reference": "Reference",
+    "result": "Result",
+    "units": "Units",
+    "parameter": "Parameter",
+    "letterhead": "Letterhead",
+    "margins": "Margins",
+    "top": "Top",
+    "left": "Left",
+    "showLetterhead": "Show Letterhead"
+  },
+  "common": {
+    "total": "total",
+    "searchPH": "Search by name, code or phone"
+  }
+}

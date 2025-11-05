@@ -1,0 +1,58 @@
+:root{
+  --brand: #0f766e; /* teal */
+  --accent: #f59e0b; /* saffron */
+  --text-dark: #0b1324;
+  --glass: rgba(255,255,255,0.8);
+  --shadow: 0 12px 36px rgba(0,0,0,.08);
+}
+*{font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;}
+body{background: radial-gradient(1200px 500px at 10% 0%, rgba(15,118,110,.10), transparent 60%), radial-gradient(800px 500px at 90% 0%, rgba(245,158,11,.10), transparent 60%), #f7fafc;}
+
+.navbar-glass{backdrop-filter:saturate(180%) blur(14px); background:var(--glass); box-shadow:var(--shadow);}
+.navbar-brand span{letter-spacing:-.02em;}
+.nav-link{font-weight:500;}
+
+.hero{background: linear-gradient(180deg, rgba(15,118,110,.05), rgba(245,158,11,.03)); border-bottom:1px solid rgba(0,0,0,.06);}
+.hero .title{font-weight:800; letter-spacing:-.02em; color:var(--text-dark);}
+
+.badge-soft{background: rgba(15,118,110,.12); color:#064e3b; border:1px solid rgba(15,118,110,.22);}
+.card{border:none; border-radius:18px; box-shadow: var(--shadow);}
+.card-header{background: transparent; border-bottom:1px solid rgba(0,0,0,.06);}
+
+.btn-rounded{border-radius:999px;}
+.btn-primary{background:var(--brand); border-color:var(--brand);}
+.btn-outline-primary{color:var(--brand); border-color:var(--brand);}
+.btn-outline-primary:hover{background:var(--brand); color:#fff;}
+
+.search-input{border-radius:999px !important; padding-left:42px !important;}
+.search-icon{position:absolute; left:14px; top:10px; color:#6b7280;}
+
+.report-paper{background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding: var(--pad-top, 32px) 32px 32px var(--pad-left, 32px); box-shadow:var(--shadow); position:relative;}
+.report-letterhead{position:absolute; inset:0; background-repeat:no-repeat; background-size:contain; background-position:top left; opacity: var(--letterhead-opacity, .25); pointer-events:none;}
+.qr-box{width:96px; height:96px; border:1px dashed #e5e7eb; display:flex; align-items:center; justify-content:center; border-radius:8px;}
+
+@media print{
+  .navbar, .no-print{display:none !important;}
+  .report-paper{box-shadow:none !important; border:none !important;}
+  body{background:#fff;}
+}
+
+.parameter-row input, .parameter-row select{ min-width: 120px; }
+
+
+  :root { --header-h: 64px; }            /* tweak if your navbar is taller */
+  /* if your navbar is fixed-top, give body padding so content isn't hidden */
+  body { padding-top: var(--header-h); }
+
+  /* floating alert container */
+  #alert {
+    position: fixed;
+    top: calc(var(--header-h) + 12px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(680px, calc(100% - 2rem));
+    z-index: 1085;                        /* above Bootstrap navbar */
+    pointer-events: none;
+  }
+  #alert .alert { pointer-events: all; }  /* keep buttons clickable */
+
